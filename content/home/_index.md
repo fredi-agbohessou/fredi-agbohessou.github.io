@@ -79,7 +79,7 @@ function toggleTOC() {
 ---
 
 ### Hello and Welcome! 👋
-I am a researcher at [UPR aïda](https://www.cirad.fr/nous-connaitre/unites-de-recherche/aida)/[Cirad](https://www.cirad.fr/en), working on agronomy, climate change adaptation and mitigation, with a focus on tropical ecosystems. 
+I am a researcher at [UPR aïda](https://www.cirad.fr/nous-connaitre/unites-de-recherche/aida)/[CIRAD](https://www.cirad.fr/en), working on agronomy, climate change adaptation and mitigation, with a focus on tropical ecosystems. 
 
 My research aims to generate insights into the biogeophysical impacts (e.g., albedo, surface infrared radiation, evapotranspiration) and biogeochemical impacts (e.g., greenhouse gas emissions) of various agricultural practices. The goal is to better understand how these practices can contribute to both mitigating and adapting to climate change in tropical regions. To achieve this, my approach combines field experiments with modeling techniques and upscaling to examine the broader implications of these practices on a larger, more applicable scale.
 
@@ -104,8 +104,9 @@ I integrate data from field experiments, eddy covariance systems, and remote sen
 ---
 
 ### Experience 💼
-- **Researcher** &#8729; agronomy, climate change adaptation & mitigation in tropical ecosystems &#8729; *Cirad (Montpellier, France)* &#8729; 05/2025 - ongoing
-- **Postdoctoral Researcher** &#8729; modeling the impact of climatic stresses on the functioning of rubber trees (*Hevea brasiliensis*) &#8729; *Cirad (Montpellier, France)* &#8729; 05/2024 - 04/2025
+- **Researcher seconded to the University of Zimbabwe** &#8729; agronomy, climate change adaptation & mitigation in tropical ecosystems &#8729; *CIRAD / University of Zimbabwe (Harare, Zimbabwe)* &#8729; 10/2025 - ongoing
+- **Researcher** &#8729; agronomy, climate change adaptation & mitigation in tropical ecosystems &#8729; *CIRAD / UPR AIDA (Montpellier, France)* &#8729; 05/2025 - ongoing
+- **Postdoctoral Researcher** &#8729; modeling the impact of climatic stresses on the functioning of rubber trees (*Hevea brasiliensis*) &#8729; *CIRAD / UMR ECO&SOLS (Montpellier, France)* &#8729; 05/2024 - 04/2025
 - **PhD Researcher** &#8729; Modeling greenhouse gas balance in agro-silvo-pastoral systems of the Sahel: from plot to landscape &#8729; *ISRA / LMI IESOL / Lero (Dakar, Senegal and Toulouse, France)* &#8729; 01/2021 - 03/2024
 - **Internship in Agronomy/Remote Sensing/Biostatistics** &#8729; Using drones to upscale yield and land-equivalent-ratio (LER) from
 plot to stand in an agro-silvo-pastoral system through a geostatistical-based method &#8729; *IRD / ISRA (Dakar, Senegal)* &#8729; 04/2019 - 12/2020
@@ -146,18 +147,5 @@ plot to stand in an agro-silvo-pastoral system through a geostatistical-based me
 
 - 2016: **Drone Setup and Usage for Park Conservation**, Abdelaziz Lawani (Eastern Kentucky University), Tanguiéta, Benin
 
----
 
-### Leadership, service and community engagement 🤝
 
-- Since 2022: **Member of European Geosciences Union**, Vienna, Austria
-
-- 2021: **Member of American Geophysical Union**, USA
-
-- 2017: **Volunteer - reforestation campaign in Zogbodomey**, ONAB Zogbodomey, Benin
-
-- 2017: **Member of the Young African Leaders Initiative**, (YALY) Network Dakar, Senegal
-
-- 2015: **Volunteer - reforestation campaign in Djidja**, Forest Station of Abomey Djidja, Benin
-
-- From 2014 to 2016: **Children's instructor on biblical studies** at MEF (Mission Evangélique de la Foi) Church Kandi, Benin
