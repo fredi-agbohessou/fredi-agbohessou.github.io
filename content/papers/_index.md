@@ -77,6 +77,8 @@ function toggleTOC() {
 
 ### <a id="research-articles">📚Research Articles</a>
 
+Fassinou, C., N’Goran, A., Diatta O., **Agbohessou, Y.**, Ndiaye, O., Diatta, S., Salgado, P., Taugourdeau, S., 2026. *[Influence de la distance à l’arbre sur la biomasse herbacée en zone sahélienne : une approche combinant drone et mesures de terrain (2020-2024)](https://afpf-asso.fr/tous-les-articles)*, Fourrages 268, XXXX
+
 Ba, S.M., Roupsard, O., Chapuis-Lardy, L., Bouvery, F., **Agbohessou, Y.**, Duthoit, M., Wieckowski, A., Tagesson, T., Assouma, M.H., Gaglo, E.K., Delon, C., Sambou, B., Serça, D., 2026. *[Drivers and vertical CO2 flux balances in a Sahelian agroforestry system: Insights from high frequency measurements.](https://doi.org/10.5194/soil-12-471-2026)* SOIL 12, 471–495. 
 
 Raynal, P.-A., Rajot, J.-L., Marticorena, B., Tall, A., Lemaire, B., Civil, J.-A., Fall, D.C., Dorego, G.S., Sarr, I., Faye, I., Emmendoerffer, A., Guillaume, H., Bouet, C., Affholder, F., Faye, B., **Agbohessou, Y.**, Pierre, C., (2025). *[Evaluating the impact of different agropastoral practices on wind erosion in western Sahel.](https://doi.org/10.1016/j.catena.2025.109433)* CATENA 260, 109433. 
