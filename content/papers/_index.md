@@ -103,6 +103,8 @@ Roupsard, O., Audebert, A., Ndour, A.P., Clermont-Dauphin, C., **Agbohessou, Y.*
 
 ### <a id="oral-communications">🎤Oral Communications</a>
 
+Ngao, J., **Agbohessou, Y.**, Bozonnet, C., Duthoit, M., Blitz-Frayret, C., Ramel, M., Vezy, R., Saudreau, M., Roupsard, O., Dugué Rémi, Rocheteau, A., Le Maire, G. 2026. *[MAESPA light simulations by heterogeneous black locust trees: a case study in an alley-cropping agroforestry system growing under Mediterranean climate](https://agritrop.cirad.fr/620492/)*. In : Book of abstracts of the 11th International Conference on Functional-Structural Plant Models: FSPM 2026. Pradal Christophe (ed.), Durand Jean-Baptiste (ed.). Montpellier : CIRAD, Résumé, 208-209. International Conference on Functional-Structural Plant Models (FSPM 2026). 11, Montpellier, France, 12 Octobre 2026/16 Octobre 2026
+
 **Agbohessou, Y.**, Le Maire, G., Nouvellon, Y., François, C., Delpierre, N., Cornut, I., Kasemsap, P., Sathornkich, J., Duangngam, O., Satakhun, D., Thaler, P., 2026. *[Modeling the functioning of rubber trees (Hevea brasiliensis) under changing climate and management-driven disturbances](Abstract_HRPP_seminar_Agbohessou_et_al.pdf)*, The 14th Annual Seminar of the HRPP, 4-6 November 2026, 2026, Kasetsart University,Bangkok, Thailand. [Presentation (PDF)](HRPP_Agbohessou_et_al.pdf)
 
 **Agbohessou, Y. F.**, Shumba, A., Diop, S., Civil, J.-A., Falconnier, G. N., Couëdel, A., Chikowo, R., Corbeels, M., Six, J., Thierfelder, C., and Cardinael, R. (2026): *[Simulating CO2 and N2O emissions from sub-Saharan African croplands under conservation agriculture](https://doi.org/10.5194/egusphere-egu26-9109)* , EGU General Assembly 2026, 3–8 May 2026, Vienna, Austria. Copernicus Meetings.
